@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2b1d16">
+<title>Invoice Praktis | Pesanan Jahit Lebih Rapi</title>
+<style>
+:root{--dark:#2b1d16;--cream:#fffaf4;--orange:#f5a342;--text:#2b211b;--muted:#74685f;--line:#eee2d5;--green:#137b58}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+.wrap{width:min(1080px,calc(100% - 36px));margin:auto}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.brand{font-size:20px;font-weight:800;letter-spacing:-.5px}.mark{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--dark);color:white;margin-right:8px}
+.btn{display:inline-block;background:var(--orange);color:#28190f;text-decoration:none;font-weight:800;padding:13px 20px;border-radius:12px}
+.btn.dark{background:var(--dark);color:white}.btn.light{background:white;border:1px solid var(--line)}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:62px 0 76px}
+.tag{display:inline-block;background:#fff0dc;color:#965514;border:1px solid #f2d7b6;border-radius:30px;padding:7px 12px;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.5px}
+h1{font-size:clamp(38px,5vw,61px);line-height:1.08;letter-spacing:-2px;margin:18px 0}
+h1 span{color:#b9681c}.lead{font-size:18px;color:var(--muted);max-width:560px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.small{font-size:12px;color:var(--muted);margin-top:13px}
+.mock{background:#f3dfc8;border-radius:28px;padding:26px;min-height:360px;display:flex;align-items:center;justify-content:center}
+.receipt{width:min(300px,100%);background:white;border-radius:18px;padding:23px;box-shadow:0 20px 50px #4b2b171c;transform:rotate(2deg)}
+.receipt h3{margin:0 0 3px;font-size:20px}.receipt .muted{color:#8b8179;font-size:12px}.line{height:1px;background:#eee;margin:15px 0}
+.receipt-row{display:flex;justify-content:space-between;font-size:13px;margin:9px 0}.status{display:inline-block;background:#e5f5ed;color:var(--green);padding:5px 9px;border-radius:20px;font-size:11px;font-weight:800}
+section{padding:72px 0}.white{background:white}.center{text-align:center}.eyebrow{font-size:12px;font-weight:900;letter-spacing:1.5px;color:#a45c1b;text-transform:uppercase}
+h2{font-size:clamp(29px,4vw,43px);line-height:1.15;letter-spacing:-1.3px;margin:12px auto;max-width:760px}
+.intro{max-width:680px;color:var(--muted);margin:0 auto 35px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{padding:24px;border:1px solid var(--line);border-radius:18px;background:white}
+.card .num{width:36px;height:36px;display:grid;place-items:center;border-radius:11px;background:#fff0dc;color:#965514;font-weight:900;margin-bottom:15px}
+.card h3{margin:0 0 8px}.card p{margin:0;color:var(--muted);font-size:14px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center;background:#f6ecdf;border-radius:24px;padding:34px}
+.split h2{margin:0 0 14px}.split p{color:var(--muted)}
+.checks{display:grid;gap:13px}.check{display:flex;gap:10px;font-weight:700;font-size:14px}.tick{width:24px;height:24px;flex:0 0 24px;display:grid;place-items:center;border-radius:50%;background:#e1f3e9;color:var(--green)}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.feature{padding:22px;border:1px solid var(--line);border-radius:17px}.icon{font-size:25px;margin-bottom:10px}.feature h3{margin:0 0 7px;font-size:17px}.feature p{margin:0;color:var(--muted);font-size:14px}
+.cta{background:var(--dark);color:white;border-radius:26px;padding:48px 25px;text-align:center}.cta h2{color:white}.cta p{color:#ded0c5;max-width:620px;margin:12px auto 24px}
+.faq{max-width:740px;margin:30px auto 0}.faq details{padding:17px 18px;background:white;border:1px solid var(--line);border-radius:13px;margin:10px 0}.faq summary{font-weight:800;cursor:pointer}.faq p{font-size:14px;color:var(--muted);margin-bottom:0}
+footer{padding:25px 0;color:var(--muted);font-size:12px}footer .wrap{border-top:1px solid var(--line);padding-top:20px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:38px 0 55px;gap:30px}.hero-copy{text-align:center}.lead{margin-left:auto;margin-right:auto}.actions{justify-content:center}.mock{min-height:310px;padding:18px}.cards,.features{grid-template-columns:1fr}.split{grid-template-columns:1fr;padding:25px}section{padding:55px 0}header .btn{padding:10px 13px;font-size:13px}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="brand"><span class="mark">IP</span>Invoice Praktis</div>
+  <a class="btn dark" href="https://invoicepraktis.netlify.app/" target="_blank" rel="noopener">Coba gratis ↗</a>
+</header>
+
+<main>
+<section class="wrap hero">
+  <div class="hero-copy">
+    <span class="tag">Untuk usaha jahit, permak & konveksi</span>
+    <h1>Pesanan lebih rapi. <span>Pikiran lebih tenang.</span></h1>
+    <p class="lead">Masih mencatat pesanan pelanggan di buku? Saat pesanan makin banyak, detail pekerjaan dan pembayaran bisa mudah tertukar. Yuk, catat dengan cara yang lebih praktis.</p>
+    <div class="actions">
+      <a class="btn" href="https://invoicepraktis.netlify.app/" target="_blank" rel="noopener">Coba Invoice Praktis →</a>
+      <a class="btn light" href="#cara-kerja">Lihat cara kerjanya</a>
+    </div>
+    <p class="small">Buka dari browser HP. Mulai mencatat tanpa alur yang rumit.</p>
+  </div>
+  <div class="mock" aria-label="Ilustrasi nota digital">
+    <div class="receipt">
+      <h3>NOTA PESANAN</h3><div class="muted">INVOICE PRAKTIS</div>
+      <div class="line"></div>
+      <div class="receipt-row"><span>Pelanggan</span><b>Ibu Sari</b></div>
+      <div class="receipt-row"><span>Layanan</span><b>Permak celana</b></div>
+      <div class="receipt-row"><span>Biaya jasa</span><b>Rp25.000</b></div>
+      <div class="receipt-row"><span>DP</span><b>Rp10.000</b></div>
+      <div class="line"></div>
+      <div class="receipt-row"><b>Sisa pembayaran</b><b>Rp15.000</b></div>
+      <span class="status">DP DITERIMA</span>
+      <div class="line"></div><div class="muted">Contoh ilustrasi tampilan nota</div>
+    </div>
+  </div>
+</section>
+
+<section class="white" id="cerita">
+ <div class="wrap">
+  <div class="center"><div class="eyebrow">Cerita yang sering terjadi</div><h2>Awalnya satu-dua pesanan. Lama-lama, catatan mulai berantakan.</h2><p class="intro">Nama pelanggan, jenis permak, detail pekerjaan, biaya jasa, uang muka, sampai pelunasan—semuanya perlu dicatat dan diingat.</p></div>
+  <div class="cards">
+   <article class="card"><div class="num">01</div><h3>Pesanan datang</h3><p>Pelanggan membawa pakaian untuk dipermak atau membuat jahitan. Kamu perlu mencatat siapa pelanggan dan apa yang harus dikerjakan.</p></article>
+   <article class="card"><div class="num">02</div><h3>Detail jangan sampai lupa</h3><p>Kalau catatan tercecer atau keterangannya kurang jelas, pekerjaan bisa tertukar dan kamu harus mencari-cari lagi.</p></article>
+   <article class="card"><div class="num">03</div><h3>Pembayaran harus terpantau</h3><p>Ada yang bayar DP, ada yang langsung lunas, ada juga yang belum bayar. Semuanya perlu terlihat dengan jelas.</p></article>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap split">
+  <div><div class="eyebrow">Saatnya lebih tertata</div><h2>Urus pesanan tanpa mengandalkan ingatan saja.</h2><p>Invoice Praktis membantu mencatat informasi pesanan dan pembayaran dalam satu alur yang mudah diikuti.</p><a class="btn dark" href="https://invoicepraktis.netlify.app/" target="_blank" rel="noopener">Mulai coba gratis ↗</a></div>
+  <div class="checks">
+   <div class="check"><span class="tick">✓</span><span>Catat nama dan nomor WhatsApp pelanggan.</span></div>
+   <div class="check"><span class="tick">✓</span><span>Pilih jenis layanan dan tulis detail pekerjaan.</span></div>
+   <div class="check"><span class="tick">✓</span><span>Masukkan biaya jasa serta biaya aksesori.</span></div>
+   <div class="check"><span class="tick">✓</span><span>Tandai pembayaran: DP, lunas, atau belum bayar.</span></div>
+   <div class="check"><span class="tick">✓</span><span>Simpan catatan dan kirim informasi melalui WhatsApp.</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="white" id="fitur">
+ <div class="wrap">
+  <div class="center"><div class="eyebrow">Lebih praktis setiap hari</div><h2>Hal penting untuk membantu usaha tetap tertata.</h2><p class="intro">Fitur ditampilkan berdasarkan alur aplikasi pada video demo.</p></div>
+  <div class="features">
+   <article class="feature"><div class="icon">👤</div><h3>Data pelanggan</h3><p>Catat nama dan nomor WhatsApp agar informasi pelanggan tidak tercecer.</p></article>
+   <article class="feature"><div class="icon">🧵</div><h3>Detail pekerjaan</h3><p>Pilih layanan permak atau jahitan, lalu tulis keterangan pekerjaan.</p></article>
+   <article class="feature"><div class="icon">🧾</div><h3>Rincian biaya</h3><p>Masukkan harga jasa dan biaya aksesori dalam satu catatan pesanan.</p></article>
+   <article class="feature"><div class="icon">💳</div><h3>Status pembayaran</h3><p>Pantau pembayaran DP, lunas, atau belum dibayar.</p></article>
+   <article class="feature"><div class="icon">📲</div><h3>Kirim lewat WhatsApp</h3><p>Gunakan tombol kirim nota WhatsApp untuk membagikan informasi transaksi.</p></article>
+   <article class="feature"><div class="icon">📊</div><h3>Rekap & riwayat</h3><p>Lihat catatan transaksi dan ringkasan pemasukan dari halaman rekap.</p></article>
+  </div>
+ </div>
+</section>
+
+<section id="cara-kerja">
+ <div class="wrap center">
+  <div class="eyebrow">Mulai dengan mudah</div><h2>Siap mencatat pesanan dengan lebih rapi?</h2>
+  <p class="intro">Buka Invoice Praktis, masukkan data pesanan, lalu simpan dan bagikan catatannya kepada pelanggan.</p>
+  <div class="cta"><h2>Lebih fokus mengerjakan pesanan. Catatannya biar lebih tertata.</h2><p>Coba Invoice Praktis dan lihat apakah alur pencatatannya cocok untuk usaha jahit, permak, atau konveksimu.</p><a class="btn" href="https://invoicepraktis.netlify.app/" target="_blank" rel="noopener">Buka Invoice Praktis sekarang →</a></div>
+ </div>
+</section>
+
+<section class="white">
+ <div class="wrap"><div class="center"><div class="eyebrow">Pertanyaan singkat</div><h2>Masih ingin tahu?</h2></div>
+  <div class="faq">
+   <details><summary>Invoice Praktis cocok untuk usaha apa?</summary><p>Demo aplikasi berfokus pada pencatatan pesanan permak pakaian, reparasi, jahitan satuan, dan kebutuhan usaha konveksi kecil.</p></details>
+   <details><summary>Apakah bisa mencatat pembayaran DP?</summary><p>Ya. Pada demo terlihat pilihan DP (uang muka), lunas, dan belum bayar.</p></details>
+   <details><summary>Bisakah catatan dikirim ke pelanggan?</summary><p>Demo menampilkan tombol untuk mengirim nota melalui WhatsApp.</p></details>
+   <details><summary>Bagaimana cara mencobanya?</summary><p>Tekan tombol “Coba Invoice Praktis” untuk menuju aplikasi.</p></details>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap"><span>© Invoice Praktis</span><span>Catatan pesanan yang lebih praktis untuk usaha jahit dan permak.</span></div></footer>
+</body>
+</html>
